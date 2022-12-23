@@ -7,7 +7,7 @@
 
 # Documentation
 
-## Enabling and Disabling the Chat:
+## Enabling and Disabling the Chat Skript
 **There are 2 ways to do this:**
 1. You can in the `config.yml` set `enabled: true` to false
 2. You can do `/skript disable Chat`

@@ -1,4 +1,4 @@
-## Dependencies(Must Have):
+# Dependencies
 * skript: [download](https://github.com/SkriptLang/Skript/releases/tag/2.6.4)
 * skript-yaml: [download](https://github.com/Sashie/skript-yaml/releases/tag/v1.4)
 
